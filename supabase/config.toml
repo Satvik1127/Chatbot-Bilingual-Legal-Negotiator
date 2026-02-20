@@ -1,0 +1,4 @@
+project_id = "rvdwiahmgelfkaednkcx"
+
+[functions.mediate]
+verify_jwt = false
